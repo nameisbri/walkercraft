@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-03-29T00:04:08.604Z",
+  "generatedAt": "2026-06-10T11:15:37.446Z",
   "fields": [
     {
       "key": "about_heading",
@@ -322,13 +322,6 @@
       "file": "src/components/LocationPage.astro",
       "type": "text",
       "group": "Locations"
-    },
-    {
-      "key": "phone",
-      "fallback": "(226) 789-6525",
-      "file": "src/components/Contact.astro",
-      "type": "text",
-      "group": "Sitewide / Contact Info"
     },
     {
       "key": "email",
